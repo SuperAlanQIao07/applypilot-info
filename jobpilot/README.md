@@ -12,7 +12,7 @@ Features are verified against the app modules, buyer guides and the workspace/ta
 
 Run `python3 -m http.server 8793 --bind localhost --directory site` from the checkout root. The gallery has keyboard-operable tabs, a modal with Escape/focus return and a link to the original image. The mobile menu closes after navigation. FAQs and installation help use native disclosures. Primary download links, installation instructions, FAQs and the overview screenshot remain usable without JavaScript.
 
-The only external request is one unauthenticated GET to the GitHub latest-release API per page load. It times out after eight seconds. Direct package URLs must belong to the configured public release repository; errors keep both architecture choices linked to the release page. A missing build is disabled with a separate working release-page link. The page does not guess the visitor's chip. Language changes, gallery navigation and other local controls make no additional API calls.
+The only external request is one unauthenticated GET to the GitHub latest-release API per page load. It times out after eight seconds. Direct package URLs must belong to the configured public release repository; errors keep both architecture choices linked to the release page. A missing build is disabled with a separate working release-page link. The page does not guess the visitor's chip. English is the default for first visits, including browsers set to Chinese and the no-JavaScript page. An explicit language choice is remembered when storage is available. Share metadata and default screenshots also use English. Language changes, gallery navigation and other local controls make no additional API calls.
 
 ## Configuration and sharing
 

@@ -5,7 +5,7 @@
   const API = 'https://api.github.com/repos/SuperAlanQIao07/applypilot-info/releases/latest';
   const copy = window.JOBPILOT_COPY;
   const config = window.JOBPILOT_CONFIG || {};
-  let language = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+  let language = 'en';
   try {
     const saved = localStorage.getItem('jobpilot.site.language');
     if (saved === 'zh' || saved === 'en') language = saved;
