@@ -6,12 +6,15 @@
     "height": 960
   },
   "source": "Actual app HTML/CSS/JS with a read-only isolated demo server",
-  "dataset": "Fictional Taylor Example profile, employers, statistics and messages; no real account or application data",
+  "dataset": "Fictional Taylor Example profile, employers, statistics and messages; expanded overview dataset; other gallery captures retain their original smaller example; no real account or application data",
   "controls": "No update workers, mail or application runs; all POST requests denied",
   "images": [
     {
       "file": "zh-overview.webp",
-      "sha256": "ec5380756b04d520215a494170f7bc2451785dd86e39111106cc54ec3eebe010"
+      "sha256": "9603edb60367547d7af51f6890e9de1523aadfbfebd7568d57792daf2d9f9729",
+      "dataset": "Expanded fictional overview: 248 jobs, 156 submitted, 76 ready, 16 requiring review; 14 days total 156",
+      "capture_date": "2026-11-29",
+      "framing": "Actual overview scrolled to statistics; explicit demo-data badge"
     },
     {
       "file": "zh-targeted.webp",
@@ -43,7 +46,10 @@
     },
     {
       "file": "en-overview.webp",
-      "sha256": "a397aea7579ae65d6d57080713865ff58607814801459b6d16e35e43cccd37af"
+      "sha256": "49f38893038142229e2a2732ed4e754e07d5d802cbf558b1497aaa4be7afeaa7",
+      "dataset": "Expanded fictional overview: 248 jobs, 156 submitted, 76 ready, 16 requiring review; 14 days total 156",
+      "capture_date": "2026-11-29",
+      "framing": "Actual overview scrolled to statistics; explicit demo-data badge"
     },
     {
       "file": "en-targeted.webp",
